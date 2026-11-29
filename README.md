@@ -54,6 +54,8 @@ It is not a private OSINT kit, credentials bundle, login-wall scraper, or schedu
 - **Example outputs** — includes real example briefs and generated GitHub traction checks under `examples/`.
 - **Bilingual documentation** — English and Russian instructions in one README.
 
+**Try one check:** Was the mass of floating ocean plastic in 2019 estimated at 1.1–4.9 million kilograms or tonnes? Read [Results, paragraph 2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0281596#article1.body1.sec3.p2): the authors report **million tonnes**, a model estimate rather than a direct weighing.
+
 **Two ways to research:** keep the base profile for web, repositories and paper screening. For scientific literature, optionally [enable SPRUT Search and try the worked example](skills/research-intelligence/references/science-mode.md). In the [PASB methods](https://arxiv.org/html/2607.10526v5#S4.SS0.SSS0.Px1.p1), the authors report running Hermes Agent; a paper comparing source code is not the same evidence. No companion is installed by default.
 
 ## Source coverage at a glance
@@ -85,6 +87,8 @@ uses the corresponding Hermes tools when they are configured.
 
 ## Installation
 
+Start with a working [Hermes CLI](https://hermes-agent.nousresearch.com/docs/). Check `hermes profile install --help` first. Installing the profile does not install a model or sign you in to a provider.
+
 ```bash
 hermes profile install github.com/AlekseiUL/hermes-researcher-agent
 hermes profile show hermes-researcher-agent
@@ -97,15 +101,14 @@ The distribution installs without API keys. Provider and optional search/browser
 For local testing from a clone:
 
 ```bash
-hermes profile install /path/to/hermes-researcher-agent --name researcher-test --alias
-hermes -p researcher-test chat
+hermes profile install /path/to/hermes-researcher-agent --name researcher-test
+hermes -p researcher-test setup
 ```
 
-Then configure your own model provider and optional tools:
+After setup, start the test profile:
 
 ```bash
-hermes -p researcher-test setup
-hermes -p researcher-test tools
+hermes -p researcher-test chat
 ```
 
 ## Recommended Hermes toolsets
@@ -379,6 +382,8 @@ MIT. See [`LICENSE`](LICENSE).
 - **Example outputs** — реальные example briefs и generated GitHub traction checks лежат в `examples/`.
 - **Документация EN/RU** — английская и русская версии в одном README.
 
+**Пример для проверки:** сколько пластика плавало в океане в 2019 году — 1,1–4,9 млн килограммов или тонн? В [абзаце 2 раздела Results](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0281596#article1.body1.sec3.p2) авторы указывают **миллионы тонн**. Это модельная оценка, а не прямое взвешивание.
+
 **Два режима:** базовый профиль проверяет веб, репозитории и статьи без дополнений. Для научного поиска можно отдельно [подключить SPRUT Search и повторить пример](skills/research-intelligence/references/science-mode.md). В [методах PASB](https://arxiv.org/html/2607.10526v5#S4.SS0.SSS0.Px1.p1) авторы описали эксперимент с Hermes Agent; сравнение исходного кода в другой статье не доказывает запуск. По умолчанию ничего не устанавливается.
 
 ## Какие источники поддерживаются
@@ -412,6 +417,8 @@ browser и visual research использует соответствующие H
 
 ## Установка
 
+Сначала нужен рабочий [Hermes CLI](https://hermes-agent.nousresearch.com/docs/). Проверьте `hermes profile install --help`. Установка профиля не устанавливает модель и не подключает провайдера.
+
 ```bash
 hermes profile install github.com/AlekseiUL/hermes-researcher-agent
 hermes profile show hermes-researcher-agent
@@ -424,15 +431,14 @@ hermes -p hermes-researcher-agent chat
 Локальный тест из clone:
 
 ```bash
-hermes profile install /path/to/hermes-researcher-agent --name researcher-test --alias
-hermes -p researcher-test chat
+hermes profile install /path/to/hermes-researcher-agent --name researcher-test
+hermes -p researcher-test setup
 ```
 
-Потом настройте свой model provider и нужные tools:
+После настройки запустите тестовый профиль:
 
 ```bash
-hermes -p researcher-test setup
-hermes -p researcher-test tools
+hermes -p researcher-test chat
 ```
 
 ## Рекомендуемые Hermes toolsets

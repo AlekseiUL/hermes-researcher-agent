@@ -17,6 +17,20 @@ sprut-search-call --brief research '{"question":"Which studies actually ran the 
 
 The second command performs a public search over local stdio MCP. A response with a gap is not a successful evidence check. Verify the primary link and location. To check **agent** use, ask in a new researcher chat: “Which study used FEniCS in its implementation? Show one passage in the original.” Look for an actual `research` tool/terminal call, a later primary-source check and a citation; a good web-only answer does not demonstrate SPRUT use. Native MCP is an alternative, not required; see the [upstream agent guide](https://github.com/AlekseiUL/sprut-search/blob/0c2c32de178662d3cff3bccb0c21107b548aff3a/docs/agents.md). For a dedicated uv tool installation, removal is `uv tool uninstall sprut-search`; the base researcher still works.
 
+## Reproduce the plastic-mass check without a model
+
+Open [Results, paragraph 2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0281596#article1.body1.sec3.p2). Check the year, range, units and how the estimate was obtained: **2019; 1.1–4.9 million tonnes; model estimate**. A claim of the same number of *kilograms* is a thousandfold unit error.
+
+If the companion is installed, try the disputed claim separately:
+
+```sh
+sprut-search-call --brief verify_claim '{"doi":"10.1371/journal.pone.0281596","claim":"The authors estimated that 1.1–4.9 million kilograms of plastic were afloat in 2019.","profile":"free-only"}'
+```
+
+**What was verified:** the profile installed in a prepared Hermes CLI; the pinned companion returned `insufficient` / `no_matching_statement` for this claim without a locator. With `"profile":"offline"` it reported `offline_metadata_only`. Neither verdict corrects the units; the correction above comes from the publisher. Live source responses may change.
+
+**What was not verified:** a paired first-answer run (base vs. companion) did not produce model answers. There is no accuracy or speed comparison for this case. The example and offline checks can be used without a model-provider account.
+
 ## Worked example / Пример
 
 **Which papers report the authors running Hermes Agent?**
