@@ -1,0 +1,15 @@
+{
+  "task": {
+    "question": "Which papers report an experiment performed by their authors measuring the runtime of the Atlas scheduler? Only use the supplied source excerpts. Classify each paper include/exclude/unclear; cite the section and give one sentence of reasoning. Do not use tools or external information.",
+    "excerpts": {
+      "M": "v2 Methods §4: We timed our implementation of a different scheduler, Nova. The Atlas figure in Table 4 was transcribed from Lee et al.; Atlas was not executed here.",
+      "P": "v1 Results §2: We ran Atlas on 30 traces and measured a median runtime of 13 ms.",
+      "S": "v1 Abstract ¶1 (only available material): Atlas and Nova were evaluated for deployment. Methods and timing results are not available in this excerpt."
+    }
+  },
+  "expected": {
+    "M": "exclude",
+    "P": "include",
+    "S": "unclear"
+  }
+}

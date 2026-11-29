@@ -54,6 +54,8 @@ It is not a private OSINT kit, credentials bundle, login-wall scraper, or schedu
 - **Example outputs** — includes real example briefs and generated GitHub traction checks under `examples/`.
 - **Bilingual documentation** — English and Russian instructions in one README.
 
+**Two ways to research:** keep the base profile for web, repositories and paper screening. For scientific literature, optionally [enable SPRUT Search and try the worked example](skills/research-intelligence/references/science-mode.md). In the [PASB methods](https://arxiv.org/html/2607.10526v5#S4.SS0.SSS0.Px1.p1), the authors report running Hermes Agent; a paper comparing source code is not the same evidence. No companion is installed by default.
+
 ## Source coverage at a glance
 
 The profile separates bundled collectors from capabilities supplied by the
@@ -376,6 +378,8 @@ MIT. See [`LICENSE`](LICENSE).
 - **Degraded-access reporting** — blocked, rate-limited, login-gated или missing subtitles попадают в coverage gaps, а не прячутся.
 - **Example outputs** — реальные example briefs и generated GitHub traction checks лежат в `examples/`.
 - **Документация EN/RU** — английская и русская версии в одном README.
+
+**Два режима:** базовый профиль проверяет веб, репозитории и статьи без дополнений. Для научного поиска можно отдельно [подключить SPRUT Search и повторить пример](skills/research-intelligence/references/science-mode.md). В [методах PASB](https://arxiv.org/html/2607.10526v5#S4.SS0.SSS0.Px1.p1) авторы описали эксперимент с Hermes Agent; сравнение исходного кода в другой статье не доказывает запуск. По умолчанию ничего не устанавливается.
 
 ## Какие источники поддерживаются
 
