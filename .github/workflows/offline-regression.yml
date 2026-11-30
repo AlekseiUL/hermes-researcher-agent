@@ -6,7 +6,7 @@ jobs:
   regression:
     strategy:
       matrix:
-        os: [ubuntu-latest, macos-14]
+        os: [ubuntu-latest, macos-15]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     steps:
@@ -16,5 +16,7 @@ jobs:
           python-version: '3.12'
       - name: Run synthetic offline regression
         run: python3 -m unittest discover -s tests -p test_behavioral_contract.py -v
+      - name: Check synthetic paper screening verdicts
+        run: python3 -B -m unittest discover -s tests -p test_science_screen.py -v
       - name: Verify portable helpers survive distribution installation
         run: python3 -B -m unittest discover -s tests -p test_distribution_install.py -v

@@ -11,6 +11,8 @@ All notable public-distribution changes are documented here.
 
 ## Unreleased
 
+- Screen studies by explicit criteria (include, exclude, unclear) with located primary evidence. SPRUT Search is an optional, separately installed companion; the default profile and its permissions are unchanged.
+
 - Added privacy-minimized `operation-audit/v1` JSONL events for the public-distribution audit and opt-in YouTube subprocess auditing.
 - Added regression coverage proving that YouTube audit events omit queries and command arguments.
 - Documented the reviewed `AT-001`, `AUD-003`, and `LOG-001` scanner findings, narrow-suppression policy, and reproduction requirements.

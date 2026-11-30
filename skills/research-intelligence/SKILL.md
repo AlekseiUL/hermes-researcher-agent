@@ -38,6 +38,12 @@ Do not use for:
 - legal/medical/financial conclusions without qualified review;
 - public posting, registration, payment, joining, following, liking, DMing, or emailing without explicit approval.
 
+## Screening scientific studies
+
+When asked which papers meet a condition, state the conditions first. For an author-run experiment require the right system, an actual run by the authors, and a result of that run. For each supplied paper give **include**, **exclude** (the available source establishes a mismatch), or **unclear** (evidence is missing). Keep all supplied papers, not just the hits. Cite the version and section, sentence or cell; distinguish measured from modelled results, authors' findings from cited work, and preprints from peer-reviewed papers. Respect abstract-only and offline limits. Return verified items even when another source cannot be read.
+
+No companion is required. If this installation has enabled SPRUT Search, use its native `research` tool or the `sprut-search-call` terminal command for public paper discovery. Open its `first_check.url` (full report: `answer_context.first_check.url`) and verify the passage before citing it. For a disputed statement with a DOI use `verify_claim`; for a specific table use `read_table`. A record or review passage is a lead, not a verdict. After an insufficient result, do not rephrase and retry: read a permitted primary source or report the gap. Never install tools on the user's behalf or send private context. If SPRUT is unavailable, use the normal primary-source route. Skip SPRUT for prices, general web, GitHub traction and community questions. See [setup and example](references/science-mode.md).
+
 ## Core Research Loop
 
 1. **Frame the decision.** Name the user decision: adopt, buy, compare, reject, watch, implement, contact, investigate, or hand off.

@@ -11,6 +11,7 @@ RU_MARKER = "# Hermes Researcher Agent — исследовательский а
 CAPABILITY_PAIRS = (
     ("v0.4.1", "v0.4.1"),
     ("research-run/v1", "research-run/v1"),
+    ("SPRUT Search", "SPRUT Search"),
     ("Source-lineage checks", "Проверка происхождения источников"),
     ("Counterexample gate", "Поиск контрпримеров"),
     ("MarkItDown", "MarkItDown"),

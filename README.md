@@ -4,35 +4,18 @@
 
 ![Hermes Researcher Agent cover: dramatic researcher poster with the text “researcher” and “из-под земли достану”.](docs/assets/researcher-agent-cover.jpg)
 
-A privacy-safe Hermes Agent profile for public-source research, document ingestion, source scouting, evidence grading, and decision-ready briefs.
+**A research profile for [Hermes Agent](https://hermes-agent.nousresearch.com/docs/).** Use it to decide which tool to adopt, whether a project is maintained, or how well a public claim holds up. The brief leads with a recommendation, links to its evidence, and explains what could change the conclusion.
 
-**Tagline:** Public-source research with an evidence gate — no private data, no secret sauce leaks.
+[Install](#installation) · [Read a project assessment](examples/github-traction-nousresearch-hermes-agent.md) · [See a decision brief](examples/research-brief-researcher-agent-readiness.md) · [Русский](#ru)
 
-This repository packages a clean researcher profile for [Hermes Agent](https://hermes-agent.nousresearch.com/docs/). It is built for people who need an AI research operator that can search broadly, verify carefully, separate fact from interpretation, and return a practical recommendation instead of a raw link dump.
+### What you can investigate
 
-This is **not** an export of a private internal agent. It is a sanitized public distribution: reusable methodology, safe default boundaries, research skills, templates, and helper scripts — without private memories, sessions, credentials, cron jobs, or owner-specific sources.
+- **Products and competing tools.** Compare pricing, limits and release notes with demonstrations on YouTube and reports from users. Identify which differences matter for your requirements.
+- **Open-source projects.** Inspect GitHub releases, recent commits, issues, tests and licensing before adding a dependency. Stars signal attention; they do not establish usage or maintenance.
+- **User experience.** Look for recurring problems across Reddit, Hacker News, Stack Exchange and GitHub discussions. Check video subtitles and public comments where available; a handful of complaints is not a market-wide finding.
+- **Documents and studies.** Trace a claim to the section or table in a public report, spreadsheet or paper. For literature searches, [SPRUT Search](skills/research-intelligence/references/science-mode.md) is optional; the base profile works without it.
 
----
-
-## What this is
-
-This repository packages a Hermes profile distribution for:
-
-- public-source research and source scouting;
-- tool, vendor, repository, model, product, and paper comparison;
-- GitHub/project traction checks;
-- official docs, changelog, release, pricing, RSS/Atom, and public API research;
-- community-pain and adoption-signal analysis;
-- evidence-gated decision briefs.
-
-It is not a private OSINT kit, credentials bundle, login-wall scraper, or scheduled monitoring service out of the box. It is a safe starter researcher that uses the tools available in the installer's own Hermes setup.
-
-## Who it is for
-
-- Builders who need fast but evidence-aware research.
-- Operators comparing tools, vendors, repositories, or public claims.
-- Teams that want a reusable research profile across machines.
-- Hermes users who want a researcher agent without importing someone else's private memory or cron jobs.
+**How it weighs evidence:** five articles repeating the same announcement count as one source, not five confirmations. For a consequential claim, the researcher looks for evidence against it. If a discussion is inaccessible or only a paper’s abstract is available, the brief says what remains unverified.
 
 ## Key features
 
@@ -53,6 +36,8 @@ It is not a private OSINT kit, credentials bundle, login-wall scraper, or schedu
 - **Degraded-access reporting** — blocked, rate-limited, login-gated, or subtitle-missing sources are labeled as coverage gaps instead of hidden.
 - **Example outputs** — includes real example briefs and generated GitHub traction checks under `examples/`.
 - **Bilingual documentation** — English and Russian instructions in one README.
+
+
 
 ## Source coverage at a glance
 
@@ -83,6 +68,8 @@ uses the corresponding Hermes tools when they are configured.
 
 ## Installation
 
+Start with a working [Hermes CLI](https://hermes-agent.nousresearch.com/docs/). Check `hermes profile install --help` first. Installing the profile does not install a model or sign you in to a provider.
+
 ```bash
 hermes profile install github.com/AlekseiUL/hermes-researcher-agent
 hermes profile show hermes-researcher-agent
@@ -95,15 +82,14 @@ The distribution installs without API keys. Provider and optional search/browser
 For local testing from a clone:
 
 ```bash
-hermes profile install /path/to/hermes-researcher-agent --name researcher-test --alias
-hermes -p researcher-test chat
+hermes profile install /path/to/hermes-researcher-agent --name researcher-test
+hermes -p researcher-test setup
 ```
 
-Then configure your own model provider and optional tools:
+After setup, start the test profile:
 
 ```bash
-hermes -p researcher-test setup
-hermes -p researcher-test tools
+hermes -p researcher-test chat
 ```
 
 ## Recommended Hermes toolsets
@@ -323,39 +309,26 @@ MIT. See [`LICENSE`](LICENSE).
 
 ---
 
+<a id="ru"></a>
+
 # Hermes Researcher Agent — исследовательский агент для Hermes
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ![Обложка Hermes Researcher Agent: драматичный постер исследователя с текстом “researcher” и “из-под земли достану”.](docs/assets/researcher-agent-cover.jpg)
 
-Безопасный профиль Hermes Agent для research-задач по открытым источникам: приём документов в Markdown, поиск источников, проверка фактов, оценка доказательств и короткие решения, по которым можно действовать.
+**Исследовательский профиль для [Hermes Agent](https://hermes-agent.nousresearch.com/docs/).** Помогает выбрать инструмент, оценить проект перед внедрением или проверить публичное заявление. В начале отчёта — вывод и рекомендация. Дальше — ссылки на доказательства, разногласия между источниками и то, что может изменить вывод.
 
-**Формула:** исследователь по открытым источникам с evidence gate — без приватных данных, без секретов и без утечки внутренней кухни.
+[Установка](#установка) · [Разбор GitHub-проекта](examples/github-traction-nousresearch-hermes-agent.md) · [Образец отчёта с рекомендацией](examples/research-brief-researcher-agent-readiness.md)
 
-Этот репозиторий упаковывает чистый researcher-профиль для [Hermes Agent](https://hermes-agent.nousresearch.com/docs/). Он нужен, когда хочется не просто “найти ссылки”, а получить нормальную исследовательскую работу: что проверили, какие источники сильные, где слабые сигналы, где гипотеза, где факт, какой следующий шаг.
+### Какие задачи можно поручить
 
-Это **не** экспорт приватного внутреннего агента. Это обезличенная публичная сборка: методология, безопасные границы, research skills, шаблоны и вспомогательные скрипты — без приватной памяти, сессий, ключей, cron-задач и личных источников.
+- **Сравнить продукты и сервисы.** Сверить цены, ограничения и историю обновлений с демонстрациями на YouTube и отзывами пользователей. Понять, за какие различия стоит платить именно в вашем случае.
+- **Оценить открытый проект перед внедрением.** Посмотреть релизы на GitHub, последние изменения, открытые проблемы, тесты и лицензию. Звёзды показывают интерес, но сами по себе не доказывают, что проект поддерживают или используют.
+- **Изучить опыт пользователей.** Найти повторяющиеся жалобы и удачные сценарии в Reddit, на Hacker News, Stack Exchange и в обсуждениях GitHub. Сверить их с доступными субтитрами и комментариями на YouTube. Несколько отзывов — повод проверить проблему, а не делать вывод обо всём рынке.
+- **Разобрать документы и исследования.** Найти раздел отчёта, ячейку таблицы или фрагмент статьи, на котором держится вывод. Для поиска научных работ можно отдельно подключить [SPRUT Search](skills/research-intelligence/references/science-mode.md); для базовой работы он не нужен.
 
-## Что это
-
-Репозиторий упаковывает Hermes profile distribution для:
-
-- исследования по открытым источникам;
-- сравнения инструментов, вендоров, репозиториев, моделей, продуктов и статей;
-- проверки GitHub-проектов на реальную активность, а не только звёзды;
-- анализа официальных docs, changelog, releases, pricing, RSS/Atom и публичных API;
-- поиска community pain и слабых сигналов adoption;
-- коротких decision-ready briefs с evidence gate.
-
-Это не приватный OSINT-набор, не пачка credentials, не scraper за login-wall и не готовый сервис ежедневного мониторинга. Это безопасный стартовый researcher, который использует инструменты, доступные в вашей установке Hermes.
-
-## Для кого
-
-- Для builders, которым нужен быстрый, но доказательный research.
-- Для операторов, которые сравнивают инструменты, вендоров, репозитории или публичные claims.
-- Для команд, которым нужен один reusable researcher-профиль на разных машинах.
-- Для пользователей Hermes, которые хотят researcher agent без чужой приватной памяти и cron-задач.
+**Как агент проверяет информацию:** пять публикаций, пересказывающих один анонс, — это один источник, а не пять подтверждений. Для важного вывода агент ищет и свидетельства против. Если обсуждение недоступно или у статьи открыта только аннотация, в отчёте будет видно, что осталось непроверенным.
 
 ## Ключевые возможности
 
@@ -376,6 +349,8 @@ MIT. See [`LICENSE`](LICENSE).
 - **Degraded-access reporting** — blocked, rate-limited, login-gated или missing subtitles попадают в coverage gaps, а не прячутся.
 - **Example outputs** — реальные example briefs и generated GitHub traction checks лежат в `examples/`.
 - **Документация EN/RU** — английская и русская версии в одном README.
+
+
 
 ## Какие источники поддерживаются
 
@@ -408,6 +383,8 @@ browser и visual research использует соответствующие H
 
 ## Установка
 
+Сначала нужен рабочий [Hermes CLI](https://hermes-agent.nousresearch.com/docs/). Проверьте `hermes profile install --help`. Установка профиля не устанавливает модель и не подключает провайдера.
+
 ```bash
 hermes profile install github.com/AlekseiUL/hermes-researcher-agent
 hermes profile show hermes-researcher-agent
@@ -420,15 +397,14 @@ hermes -p hermes-researcher-agent chat
 Локальный тест из clone:
 
 ```bash
-hermes profile install /path/to/hermes-researcher-agent --name researcher-test --alias
-hermes -p researcher-test chat
+hermes profile install /path/to/hermes-researcher-agent --name researcher-test
+hermes -p researcher-test setup
 ```
 
-Потом настройте свой model provider и нужные tools:
+После настройки запустите тестовый профиль:
 
 ```bash
-hermes -p researcher-test setup
-hermes -p researcher-test tools
+hermes -p researcher-test chat
 ```
 
 ## Рекомендуемые Hermes toolsets
